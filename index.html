@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Uche Born Nigga Entertainment</title>
+  <link rel="icon" type="image/jpeg" href="images/logo.jpeg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" style="display: flex; align-items: center; gap: 0.75rem; text-decoration: none;">
+      <img src="images/logo.jpeg" alt="UBN Logo" style="height: 44px; width: auto; border-radius: 4px;">
+      <h1 style="font-size: 1.25rem; color: #f59e0b; letter-spacing: 0.5px; margin: 0;">
+        Uche Born Nigga <span style="color: #ffffff;">Entertainment</span>
+      </h1>
+    </a>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="html/about.html">About</a>
+      <a href="html/contact.html">Contact</a>
+      <a href="html/dashboard.html">Artist Hub</a>
+      <a href="html/login.html">Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Stream, Download &amp; Drop Your Sound</h2>
+      <p style="color: #a1a1aa; margin: 0.5rem 0 1.25rem;">
+        Home for Afrobeats, Street-Hop, Hip-Hop, and rising independent artists. Play tracks live or download directly.
+      </p>
+      <a href="html/login.html" class="btn">Login / Upload Your Music</a>
+    </section>
+
+    <section class="card">
+      <div class="track-header">
+        <h3>Latest Releases</h3>
+        <input
+          type="text"
+          id="searchTracks"
+          placeholder="Search song or artist..."
+          style="max-width: 260px;"
+        >
+      </div>
+      <div id="musicList"></div>
+    </section>
+  </main>
+
+  <script type="module" src="js/music.js"></script>
+</body>
+</html>
